@@ -1,0 +1,11 @@
+package com.example.spring_boot_design_patterns.strategy;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class DefaultStrategy implements TextStrategy {
+    @Override
+    public String apply(String text) {
+        return text;
+    }
+}
